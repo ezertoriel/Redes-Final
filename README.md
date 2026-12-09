@@ -18,11 +18,11 @@
 
 
 ## Dispositivos utilizados
-Atacante (KaliLinux)
-Servidor Web
-Router
-Switch
-Usuario (ubuntu)
+1. Atacante (KaliLinux)
+2. Servidor Web
+3. Router
+4. Switch
+5. Usuario (ubuntu)
 
 ## Direccionamiento IP
 | Red | Equipo/Puerto | IP |
