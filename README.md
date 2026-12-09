@@ -28,3 +28,11 @@
 | Red | Equipo/Puerto | IP |
 | :--- | :---: | ---: |
 | Red | Dispositivos | 0.0.0.0 |
+
+## Conectividad
+<img width="1309" height="566" alt="image" src="https://github.com/user-attachments/assets/4510434e-09e5-4502-a0fb-6de2a97757f8" />
+
+<img width="831" height="479" alt="image" src="https://github.com/user-attachments/assets/1d3aee2d-7e51-47e5-8bd1-0dae14ee3444" />
+
+## 
+
