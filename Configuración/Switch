@@ -5,3 +5,5 @@ interface vlan 1
 ip address 192.8.63.2 255.255.255.0
 no shutdown
 exit
+end
+write
