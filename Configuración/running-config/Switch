@@ -1,6 +1,6 @@
 Building configuration...
 
-Current configuration : 2962 bytes
+Current configuration : 2869 bytes
 version 15.2
 service timestamps debug datetime msec
 service timestamps log datetime msec
@@ -54,7 +54,6 @@ Supplemental End User License Restrictions
 
 This IOSv software is provided AS-IS without warranty of any kind. Under no circumstances may this software be used separate from the Cisco Modeling Labs Software that this software was provided with, or deployed or used as part of a production environment.
 
-
 By using the software, you agree to abide by the terms and conditions of the Cisco End User License Agreement at http://www.cisco.com/go/eula. Unauthorized use or distribution of this software is expressly prohibited.
 ^C
 banner login ^C
@@ -69,6 +68,4 @@ By using the software, you agree to abide by the terms and conditions of the Cis
 line con 0
 line aux 0
 line vty 0 4
-monitor session 1 source interface Gi0/1 - 2
-monitor session 1 destination interface Gi0/3
 end
