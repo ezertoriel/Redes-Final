@@ -10,6 +10,7 @@
 
 
 ## Diagrama Lógico
+<img width="2904" height="1892" alt="image" src="https://github.com/user-attachments/assets/e0f1a309-6beb-4949-87eb-9373822ef0e3" />
 
 
 ## Topologia
@@ -17,6 +18,11 @@
 
 
 ## Dispositivos utilizados
+Atacante (KaliLinux)
+Servidor Web
+Router
+Switch
+Usuario (ubuntu)
 
 ## Direccionamiento IP
 | Red | Equipo/Puerto | IP |
