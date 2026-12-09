@@ -32,9 +32,9 @@ Se implemento un Servidor web que fue vulnerable en un principio y luego se apli
 | :--- | :---: | ---: |
 | LAN | Router gig0/1 | 192.8.63.1 |
 | LAN | Switch Vlan1 | 192.8.63.2 |
-| LAN | Web-Server | 192.8.63.5 |
-| LAN | Usuario | 192.8.63.7 |
-| LAN | Atacante | 192.8.63.10 |
+| LAN | Web-Server e0/1 | 192.8.63.5 |
+| LAN | Usuario e0/1 | 192.8.63.7 |
+| LAN | Atacante eth1 | 192.8.63.10 |
 
 ## Conectividad
 <img width="1309" height="566" alt="image" src="https://github.com/user-attachments/assets/4510434e-09e5-4502-a0fb-6de2a97757f8" />
