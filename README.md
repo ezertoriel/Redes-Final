@@ -13,6 +13,7 @@
 
 
 ## Topologia
+<img width="618" height="469" alt="image" src="https://github.com/user-attachments/assets/ba485fd0-c492-4e4f-828c-d33cabc2c26c" />
 
 
 ## Dispositivos utilizados
