@@ -1,0 +1,10 @@
+enable
+configure terminal
+no ip domain-lookup
+hostname Ezequiel-0863
+interface GigabitEthernet0/1
+ip address 192.8.63.1 255.255.255.0
+description Conexion-Lab
+duplex full
+no shutdown
+exit
