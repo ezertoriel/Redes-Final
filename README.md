@@ -42,5 +42,8 @@
 
 <img width="751" height="379" alt="image" src="https://github.com/user-attachments/assets/2df3c5c5-b5d6-4aa2-8384-7c30216e1763" />
 
+## Captura de Intento de Sesión con la cookie, fallando por las medidas de mitigación 
+<img width="955" height="250" alt="image" src="https://github.com/user-attachments/assets/0d7dbc8b-c822-4d7a-ba2c-20f87a224471" />
+
 
 
