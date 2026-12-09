@@ -8,3 +8,5 @@ description Conexion-Lab
 duplex full
 no shutdown
 exit
+end
+write
