@@ -38,12 +38,20 @@
 
 <img width="767" height="376" alt="image" src="https://github.com/user-attachments/assets/9efec665-0c1f-47bf-b2b9-1b17e6c4bbda" />
 
+## Cookie capturada por el Atacante.
+
+
 ## Captura con la Cookie
 
 <img width="751" height="379" alt="image" src="https://github.com/user-attachments/assets/2df3c5c5-b5d6-4aa2-8384-7c30216e1763" />
 
 ## Captura de Intento de Sesión con la cookie, fallando por las medidas de mitigación 
 <img width="955" height="250" alt="image" src="https://github.com/user-attachments/assets/0d7dbc8b-c822-4d7a-ba2c-20f87a224471" />
+
+## Trafico Cifrado evitando que no pueda obtener las cookie el atacante.
+<img width="992" height="607" alt="image" src="https://github.com/user-attachments/assets/81f85b9c-68bb-4ac1-98d4-ba20e5d39f66" />
+
+
 
 
 
