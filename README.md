@@ -39,6 +39,7 @@
 <img width="767" height="376" alt="image" src="https://github.com/user-attachments/assets/9efec665-0c1f-47bf-b2b9-1b17e6c4bbda" />
 
 ## Cookie capturada por el Atacante.
+<img width="978" height="660" alt="image" src="https://github.com/user-attachments/assets/95876b1c-96c5-429f-89a3-cdbcadf0ebb9" />
 
 
 ## Captura con la Cookie
