@@ -55,6 +55,10 @@ Se implemento un Servidor web que fue vulnerable en un principio y luego se apli
 
 <img width="609" height="224" alt="image" src="https://github.com/user-attachments/assets/e8771ee1-9ffc-4a92-871e-40f4add578b4" />
 
+## Usuario solo puede ingresar por https y si intenta por http lo redirige a https.
+<img width="917" height="579" alt="image" src="https://github.com/user-attachments/assets/fca6e672-4a25-483f-bf77-80b2af0feb79" />
+
+
 
 ## Captura con la Cookie, la cual servirá para saltar la sesión y poder ingresar sin las credenciales
 
