@@ -38,4 +38,9 @@
 
 <img width="767" height="376" alt="image" src="https://github.com/user-attachments/assets/9efec665-0c1f-47bf-b2b9-1b17e6c4bbda" />
 
+## Captura con la Cookie
+
+<img width="751" height="379" alt="image" src="https://github.com/user-attachments/assets/2df3c5c5-b5d6-4aa2-8384-7c30216e1763" />
+
+
 
