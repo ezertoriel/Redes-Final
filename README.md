@@ -17,7 +17,7 @@
 
 ## Dispositivos utilizados
 
-## Direccionamiento IP (basado en los ultimos digitos de mi matricula 0863)
+## Direccionamiento IP
 | Red | Equipo/Puerto | IP |
 | :--- | :---: | ---: |
 | Red | Dispositivos | 0.0.0.0 |
