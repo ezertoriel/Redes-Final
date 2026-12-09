@@ -34,5 +34,8 @@
 
 <img width="831" height="479" alt="image" src="https://github.com/user-attachments/assets/1d3aee2d-7e51-47e5-8bd1-0dae14ee3444" />
 
-## 
+## Puerto Espejo desde el switch
+
+<img width="767" height="376" alt="image" src="https://github.com/user-attachments/assets/9efec665-0c1f-47bf-b2b9-1b17e6c4bbda" />
+
 
